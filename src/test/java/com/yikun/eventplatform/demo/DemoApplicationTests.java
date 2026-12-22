@@ -1,4 +1,4 @@
-package com.yikun.metricplatform.demo;
+package com.yikun.eventplatform.demo;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
